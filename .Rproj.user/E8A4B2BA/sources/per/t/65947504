@@ -1,0 +1,26 @@
+{
+    "id": "65947504",
+    "path": "~/Documents/post_project/whisky_tasting/shiny_app.py",
+    "project_path": "shiny_app.py",
+    "type": "python",
+    "hash": "372109818",
+    "contents": "",
+    "dirty": false,
+    "created": 1763111091302.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "3,42",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1763110919,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1763110919,
+    "read_only": false,
+    "read_only_alternatives": []
+}
